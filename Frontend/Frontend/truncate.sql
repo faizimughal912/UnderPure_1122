@@ -1,0 +1,16 @@
+SET FOREIGN_KEY_CHECKS = 0;
+TRUNCATE TABLE badges;
+TRUNCATE TABLE categories;
+TRUNCATE TABLE notifications;
+TRUNCATE TABLE order_items;
+TRUNCATE TABLE orders;
+TRUNCATE TABLE product_images;
+TRUNCATE TABLE products;
+TRUNCATE TABLE promotions;
+TRUNCATE TABLE reviews;
+TRUNCATE TABLE site_settings;
+TRUNCATE TABLE size_classes;
+TRUNCATE TABLE user_notifications;
+TRUNCATE TABLE users;
+TRUNCATE TABLE wishlists;
+SET FOREIGN_KEY_CHECKS = 1;
